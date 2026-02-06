@@ -49,14 +49,14 @@ public class MainActivity extends AppCompatActivity implements AddCityFragment.A
         cityAdapter = new CityArrayAdapter(this, dataList);
         cityList.setAdapter(cityAdapter);
 
-        // Tap row to EDIT
+        //row to edit
         cityList.setOnItemClickListener((parent, view, position, id) -> {
             City clicked = dataList.get(position);
             AddCityFragment.newInstanceForEdit(clicked, position)
                     .show(getSupportFragmentManager(), "Edit City");
         });
 
-        // FAB to ADD
+        //fab like in manual
         FloatingActionButton fab = findViewById(R.id.button_add_city);
         fab.setOnClickListener(v -> {
             AddCityFragment.newInstanceForAdd()

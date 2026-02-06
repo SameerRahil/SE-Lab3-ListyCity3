@@ -43,7 +43,7 @@ public class AddCityFragment extends DialogFragment {
         Bundle args = new Bundle();
         args.putString(ARG_MODE, MODE_EDIT);
         args.putInt(ARG_POSITION, position);
-        args.putSerializable(ARG_CITY, city); // City MUST implement Serializable
+        args.putSerializable(ARG_CITY, city); //got aid from ai here for better UI in app
         fragment.setArguments(args);
         return fragment;
     }
